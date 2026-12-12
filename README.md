@@ -1,9 +1,11 @@
 # GenericParserOfDataTransmitted
-ASP.NET Core 8 Minimal API for parsing Base64-encoded CSV / internal-JSON payloads into a unified response format.
+[![CI](https://github.com/DeadRipper/GenericParserOfDataTransmitted/actions/workflows/ci.yml/badge.svg)](https://github.com/DeadRipper/GenericParserOfDataTransmitted/actions/workflows/ci.yml)
+
+ASP.NET Core 10 Minimal API for parsing Base64-encoded CSV / internal-JSON payloads into a unified response format.
 
 ## Stack
 
-- .NET 8 / C# 12
+- .NET 10 / C# 14
 - ASP.NET Core Minimal APIs
 - System.Text.Json (no external dependencies in the main project)
 - xUnit — unit tests for the parsers
@@ -31,7 +33,7 @@ tests/
 
 ## Running locally
 
-Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
+Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ```bash
 git clone <REPOSITORY_URL>
